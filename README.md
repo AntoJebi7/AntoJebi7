@@ -1,23 +1,27 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Anto Jebikshan, Full Stack and AI Agent Engineer. Next.js, NestJS, TypeScript, Spring Boot, LangGraph and RAG. Based in Tamil Nadu, India."/>
+# Anto Jebikshan
 
-<img src="./assets/stats.svg" width="100%" alt="GitHub pulse: profile views, total contributions, current and longest streak, and the last 12 months of contributions"/>
+**Full Stack and AI Agent Engineer** · Tamil Nadu, India
 
-<img src="./assets/terminal.svg" width="100%" alt="anto.config.ts: role, what I build, stack and what I am learning"/>
+<a href="https://www.antojebikshan.com">antojebikshan.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/antojebi">LinkedIn</a>
 
-<img src="./assets/about.svg" width="100%" alt="01 About: a full stack and AI agent engineer who enjoys the whole journey, from schema to deploy"/>
-
-<img src="./assets/stack.svg" width="100%" alt="02 Tech stack: languages, frontend, backend, AI and LLM, automation, DevOps and cloud, security and design"/>
-
-<img src="./assets/journey.svg" width="100%" alt="03 Journey: learned the craft, first real users, went full stack, into AI agents, always building"/>
-
-<a href="https://www.antojebikshan.com"><img src="./assets/cta.svg" width="100%" alt="Have an idea that needs a builder? Visit antojebikshan.com"/></a>
-
-<a href="https://www.antojebikshan.com"><b>antojebikshan.com</b></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/antojebi"><b>LinkedIn</b></a>
-
-<img src="https://komarev.com/ghpvc/?username=antodev&style=flat-square&color=3b6cf6" width="1" height="1" alt=""/>
+<img src="https://komarev.com/ghpvc/?username=antodev&style=flat-square&color=3b6cf6&label=Profile+views" alt="Profile views"/>
 
 </div>
+
+### About
+
+I build web products end to end, from database schema to deployment. Most of my recent work is on AI agents and retrieval augmented generation (RAG): systems that hold real conversations, use tools and run reliably in production.
+
+- Building full stack apps with Next.js, NestJS and TypeScript
+- Designing AI agents with LangGraph, tool calling and RAG pipelines
+- Learning more about distributed systems and cloud infrastructure
+
+### Tech stack
+
+<img src="https://skillicons.dev/icons?i=ts,js,java,py,nextjs,react,tailwind,nodejs,nestjs,spring,postgres,mongodb,redis,docker,aws,git,linux&theme=light&perline=17" alt="TypeScript, JavaScript, Java, Python, Next.js, React, Tailwind, Node.js, NestJS, Spring, PostgreSQL, MongoDB, Redis, Docker, AWS, Git, Linux"/>
+
+### GitHub activity
+
+<img src="https://streak-stats.demolab.com?user=AntoJebi7&hide_border=true&background=FFFFFF&ring=3B6CF6&fire=3B6CF6&currStreakLabel=3B6CF6&sideNums=1F2937&sideLabels=6B7280&dates=6B7280&currStreakNum=1F2937" alt="GitHub streak stats"/>
