@@ -25,7 +25,7 @@ I build web platforms and LLM applications, from the database to deployment. I a
   </tr>
 </table>
 
-From idea to final cut with Claude Code, Blender MCP and Higgsfield MCP. These three are unofficial films, not brand ads. [Watch more on YouTube](https://www.youtube.com/@Anto_Jebikshan)
+From idea to final cut with Claude Code, Blender MCP and Higgsfield MCP. These three are unofficial films, not brand ads.
 
 ### Apps and client projects
 
