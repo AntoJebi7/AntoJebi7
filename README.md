@@ -2,7 +2,7 @@
 
 **AI Engineer and AI Video Creator** · Associate Software Engineer at StejasSYS · Tamil Nadu, India
 
-[Portfolio](https://antojebikshan.com) · [YouTube](https://www.youtube.com/@Anto_Jebikshan)
+[Portfolio](https://antojebikshan.com)
 
 I build web platforms and LLM applications, from the database to deployment. I also direct launch films, product demos and app promos, made with AI, MCP and code.
 
